@@ -1,4 +1,4 @@
-### Hi, Hakim
+### Hi, I'm Hakim
 
 Informatics Engineering undergraduate focusing on **Full-Stack Web Development**, **Mobile Development**, **Data Analysis**, and **Cybersecurity**. Experienced in building end-to-end web systems, interactive data dashboards, and automated scraping tools.
 
