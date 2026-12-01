@@ -1,4 +1,4 @@
-### Hi, I'm Hakim
+### Hi, I'm Rizki Maulana Hakim
 
 Informatics Engineering undergraduate focusing on **Full-Stack Web Development**, **Mobile Development**, **Data Analysis**, and **Cybersecurity**. Experienced in building end-to-end web systems, interactive data dashboards, and automated scraping tools.
 
@@ -7,6 +7,7 @@ Informatics Engineering undergraduate focusing on **Full-Stack Web Development**
 #### Tech Stack & Development Tools
 
 **Languages & Frameworks**
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -21,6 +22,7 @@ Informatics Engineering undergraduate focusing on **Full-Stack Web Development**
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
 **Database, Security & Tools**
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -28,9 +30,3 @@ Informatics Engineering undergraduate focusing on **Full-Stack Web Development**
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
 ![Apache NetBeans](https://img.shields.io/badge/Apache_NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-#### GitHub Metrics
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shadowxmacine&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shadowxmacine&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
